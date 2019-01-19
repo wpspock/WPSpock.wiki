@@ -6,12 +6,12 @@
 
 <p align="center">
 
-  <a href="https://packagist.org/packages/wpbones/wpbones">
-   <img src="https://poser.pugx.org/wpbones/wpbones/license" alt="License" />
+  <a href="https://packagist.org/packages/wpspock/wpspock">
+   <img src="https://poser.pugx.org/wpspock/wpspock/license" alt="License" />
   </a>
 
-  <a href="https://packagist.org/packages/wpbones/wpbones">
-   <img src="https://poser.pugx.org/wpbones/wpbones/v/stable" alt="Latest Stable Version" />
+  <a href="https://packagist.org/packages/wpspock/wpspock">
+   <img src="https://poser.pugx.org/wpspock/wpspock/v/stable" alt="Latest Stable Version" />
   </a>
 
 </p>
