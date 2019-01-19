@@ -3,9 +3,9 @@ Prolouge
 
 Getting Started
 * [Requirements](requirements)
+* [Installation](installation)
 
 Appendix
-* [Helpers](Helpers)
 * [Contributing](contributing)
 * [Versioning](versioning)
 * [Security Vulnerabilities](security-vulnerabilities​)
