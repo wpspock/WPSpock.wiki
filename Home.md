@@ -16,18 +16,10 @@
 
 </p>
 
-WP Bones is a little Framework providing a set of tools and rules to facilitate the WordPress plugin.
-The aim of Bones is to be able to write a Plugin such as [Laravel Framework](https://laravel.com/) application.
-Sadly, WordPress architecture doesn't currently support composer/vendor philosophy yet.
-This is why some amazing features of composer/vendor architecture can't apply yet.
+WP Spock is a framework for [WordPress](http://wordpress.org) written with [composer](https://getcomposer.org/) and [Laravel Mix](https://github.com/JeffreyWay/laravel-mix).
 
-Also, see [Before submit to WordPress repository](before-submit-to-wordpress-repository) section for more coding restrictions information.
+To use this framework, you have to start from [WP Scotty](https://github.com/wpspock/WPScotty) repo as a boilerplate to create a theme.
 
-The aim of this library is to use both new and standard development tools in a WordPress environment.
-If you like [Composer](https://getcomposer.org/), [npm](https://www.npmjs.com/), [Laravel](https://laravel.com/) and [Gulp](http://gulpjs.com/), here is the framework for you.
+## Documentation
 
-
-
-## I love Laravel
-
-If you know [Laravel Framework](https://laravel.com/), you will love WP Bones Framework too. I inspired to Laravel while developing WP Bones. Even if, as you can image, the WordPress environment doesn't support Composer as we wished. So, you will find a lot of things similar to Laravel and some others very different.
+You'll find the [complete docs here](https://github.com/wpspock/WPSpock/wiki).
