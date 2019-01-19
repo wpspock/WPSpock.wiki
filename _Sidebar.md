@@ -4,6 +4,7 @@ Prolouge
 Getting Started
 * [Requirements](requirements)
 * [Installation](installation)
+* [Filesystem Anathomy](filesystem-anathomy)
 
 Appendix
 * [Contributing](contributing)
