@@ -6,7 +6,7 @@ Getting Started
 * [Installation](installation)
 * [Filesystem Anathomy](filesystem-anathomy)
 * [Configuration](configuration)
-  * [Editor](configuration#editor)
+* [Resources](resources)
 
 
 
