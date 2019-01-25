@@ -5,6 +5,10 @@ Getting Started
 * [Requirements](requirements)
 * [Installation](installation)
 * [Filesystem Anathomy](filesystem-anathomy)
+* [Configuration](#configuration)
+  * [Editor](#configuration#editor)
+
+
 
 Appendix
 * [Contributing](contributing)

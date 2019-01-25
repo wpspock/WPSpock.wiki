@@ -34,7 +34,7 @@ and you should see
                    |_|
 
 
-Spock Version 0.1.0
+Spock Version 0.1.1
 
 Usage:
 
@@ -43,6 +43,7 @@ Usage:
 Available commands:
  deploy                  Create a deploy version
  optimize                Run composer dump-autoload with -o option
+ tinker                  Interact with your application
 ```
 
 Awesome! You are ready to start to develop your first WP Spock theme.
