@@ -45,7 +45,7 @@ if(spock()->Version === '1.0.0') : ?>
 
 ### Assets
 
-Usually, you'll use the `assets` forlder for your Javascript and LESS file. WP Spock is configured to be able to compile LESS files. Anyway, feel free to use SASS as well.
+Usually, you'll use the `assets` forlder for your Javascript and LESS file. WP Spock comes with a configuration to compile LESS files. Anyway, feel free to configure your `package.json` and your environment how you wish.
 
 ```txt
 📂 resources
@@ -59,14 +59,12 @@ To compile the assets just run `yarn watch` in your terminal.
 
 
 
+### Views
 
+The most important files, I mean, the core of the theme, is in the `views` folder. In fact, you won't have to edit the usual file on the root of the theme. You'll use the files in the `views` folder.
 
 ```txt
 📂 resources
- ├📂 assets
- | ├📂 images            --> put your images here
- | ├📂 js                --> here you'll find some system js already
- | ├📂 less              --> less watcher
  ├📂 views
  | ├📂 errors
  | | ├ 404.php
@@ -88,7 +86,6 @@ To compile the assets just run `yarn watch` in your terminal.
  |   ├ search.php
  |   ├ sidebar.php
  |   ├ single.php
- ├ wp_footer.php
- ├ wp_head.php
 ```
 
+As you can see, WP Spock provides a better structure for the common files.
