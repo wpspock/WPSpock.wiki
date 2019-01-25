@@ -5,8 +5,8 @@ Getting Started
 * [Requirements](requirements)
 * [Installation](installation)
 * [Filesystem Anathomy](filesystem-anathomy)
-* [Configuration](#configuration)
-  * [Editor](#configuration#editor)
+* [Configuration](configuration)
+  * [Editor](configuration#editor)
 
 
 
